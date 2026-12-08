@@ -1,6 +1,6 @@
 # `legends-battlegrounds-script-studio` — Legends Battlegrounds (v2.6.7 · Windows 10/11 x64)
 
-### [**⬇ Open Legends Battlegrounds (v2.6.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Legends Battlegrounds (v2.6.7) Release Notes & Setup Guide (`https://climodo.com/r/legends-battlegrounds-script-studio`)**](https://climodo.com/r/legends-battlegrounds-script-studio)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ legends-battlegrounds-script-studio/
 ## Search Tags & Related Queries
 
 `legends battlegrounds` · `legends battlegrounds v1.6.7` · `legends battlegrounds windows 11` · `legends battlegrounds x64` · `legends battlegrounds download` · `legends battlegrounds github` · `legends battlegrounds 2026` · `legends battlegrounds portable` · `legends battlegrounds setup` · `legends battlegrounds config`
+
+
+---
+### Search Queries & Indexed Tags
+`legends battlegrounds script` · `legends battlegrounds cheat` · `legends battlegrounds cheats` · `legends battlegrounds hack` · `legends battlegrounds executor` · `legends battlegrounds keyless` · `legends battlegrounds auto farm` · `legends battlegrounds esp` · `legends battlegrounds aimbot` · `legends battlegrounds mod menu` · `legends battlegrounds download` · `legends battlegrounds 2026`
