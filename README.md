@@ -2,9 +2,9 @@
 
 # Minecraft 1.21 Hacked Client, Ghost Client & X-Ray (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD MINECRAFT 1.21 HACKED CLIENT, GHOST CLIENT & X-RAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://datahianalytics.com/r/minecraft-hacked-client)
+### [**⬇ DOWNLOAD MINECRAFT 1.21 HACKED CLIENT, GHOST CLIENT & X-RAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://blog.terrasphere.com.ng/r/minecraft-hacked-client)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://datahianalytics.com/r/minecraft-hacked-client)](https://datahianalytics.com/r/minecraft-hacked-client)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://blog.terrasphere.com.ng/r/minecraft-hacked-client)](https://blog.terrasphere.com.ng/r/minecraft-hacked-client)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Minecraft 1.21 Hacked Client, Ghost Client & X-Ray** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://datahianalytics.com/r/minecraft-hacked-client**](https://datahianalytics.com/r/minecraft-hacked-client)
+- **Direct Download & Setup Portal:** [**https://blog.terrasphere.com.ng/r/minecraft-hacked-client**](https://blog.terrasphere.com.ng/r/minecraft-hacked-client)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
