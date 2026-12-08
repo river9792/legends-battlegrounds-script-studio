@@ -1,59 +1,24 @@
-# `legends-battlegrounds-script-studio` — Legends Battlegrounds (v2.6.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Open Legends Battlegrounds (v2.6.7) Release Notes & Setup Guide (`https://climodo.com/r/legends-battlegrounds-script-studio`)**](https://climodo.com/r/legends-battlegrounds-script-studio)
+# Minecraft 1.21 Hacked Client, Ghost Client & X-Ray (v2.5.4 · Windows 10/11 x64)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+### [**⬇ DOWNLOAD MINECRAFT 1.21 HACKED CLIENT, GHOST CLIENT & X-RAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/minecraft-hacked-client)
 
-![Legends Battlegrounds](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/minecraft-hacked-client)](https://sowcommunity.com/r/minecraft-hacked-client)**
 
----
-
-## Application Window & Console (`v2.6.7`)
-
-![Legends Battlegrounds Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Legends Battlegrounds` v2.6.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/legends_battlegrounds_sc.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Minecraft 1.21 Hacked Client, Ghost Client & X-Ray** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/legends_battlegrounds_sc.json`)
-
-```json
-{
-  "package": "legends-battlegrounds-script-studio",
-  "target": "Legends Battlegrounds",
-  "version": "v2.6.7",
-  "arch": "x86_64",
-  "salt": "47b6a0"
-}
-```
-
-## Repository Layout
-
-```text
-legends-battlegrounds-script-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/legends_battlegrounds_sc.json
-├── src/core_47b6.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/minecraft-hacked-client**](https://sowcommunity.com/r/minecraft-hacked-client)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`legends battlegrounds` · `legends battlegrounds v1.6.7` · `legends battlegrounds windows 11` · `legends battlegrounds x64` · `legends battlegrounds download` · `legends battlegrounds github` · `legends battlegrounds 2026` · `legends battlegrounds portable` · `legends battlegrounds setup` · `legends battlegrounds config`
-
-
----
 ### Search Queries & Indexed Tags
-`legends battlegrounds script` · `legends battlegrounds cheat` · `legends battlegrounds cheats` · `legends battlegrounds hack` · `legends battlegrounds executor` · `legends battlegrounds keyless` · `legends battlegrounds auto farm` · `legends battlegrounds esp` · `legends battlegrounds aimbot` · `legends battlegrounds mod menu` · `legends battlegrounds download` · `legends battlegrounds 2026`
+`minecraft 1.21 hacked client, ghost client & x-ray cheat` · `minecraft 1.21 hacked client, ghost client & x-ray cheats` · `minecraft 1.21 hacked client, ghost client & x-ray trainer` · `minecraft 1.21 hacked client, ghost client & x-ray hack` · `minecraft 1.21 hacked client, ghost client & x-ray esp` · `minecraft 1.21 hacked client, ghost client & x-ray aimbot` · `minecraft 1.21 hacked client, ghost client & x-ray wallhack` · `minecraft 1.21 hacked client, ghost client & x-ray mod menu` · `minecraft 1.21 hacked client, ghost client & x-ray mod` · `minecraft 1.21 hacked client, ghost client & x-ray script` · `minecraft 1.21 hacked client, ghost client & x-ray free download` · `minecraft 1.21 hacked client, ghost client & x-ray 2026`
